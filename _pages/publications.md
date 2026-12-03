@@ -1,16 +1,26 @@
 ---
 layout: archive
-title: "Publications"
-permalink: /publications/
+title: "Research"
+permalink: /research/
 author_profile: true
+redirect_from:
+  - /publications/
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+My research focuses on corporate governance, competitive dynamics, and stakeholder strategy.
 
-{% include base_path %}
+## Selected Conference Presentations
 
-{% for post in site.publications reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+- Strategic Management Society Annual Conference, October 2025.
+- Academy of Management Annual Meeting, July 2025.
+- Carbon Neutrality and Climate Change Green Bag Seminar, February 2025.
+- University of Nottingham Ningbo China 8th Postgraduate Research Conference, November 2024.
+
+## Selected Doctoral Consortia and Workshops
+
+- Journal of Management Studies Paper Development Workshop, Nankai University, October 2026.
+- Strategic Entrepreneurship Journal Paper Development Workshop, June 2026.
+- Collective Impact Doctoral Workshop, April 2026.
+- Academy of Management Strategic Management Division Doctoral Student Consortium, July 2025.
+- Academy of Management Professional Development Workshop on Innovation and Non-Market Strategy, July 2025.
+- Academy of Management Journal Paper Development Workshop, Hong Kong, April 2025.
