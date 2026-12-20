@@ -342,3 +342,77 @@ body {
   margin: 0 auto;
   padding: 1.15rem var(--academic-gutter);
 }
+
+/* Keep the portrait with the bilingual heading at every viewport width. */
+.page__inner-wrap:has(.academic-portrait) {
+  --academic-portrait-width: clamp(3.85rem, 18vw, 6rem);
+  position: relative;
+}
+
+.page .page__inner-wrap:has(.academic-portrait) > header {
+  padding-right: calc(var(--academic-pad) + var(--academic-portrait-width) + 0.8rem);
+}
+
+#main .page:has(.academic-portrait) .page__title {
+  font-size: clamp(1.95rem, 9vw, 3.75rem);
+}
+
+.academic-intro:has(.academic-portrait) {
+  padding-top: 0.55rem;
+}
+
+.academic-intro:has(.academic-portrait)::before {
+  display: none;
+}
+
+.academic-portrait {
+  position: absolute;
+  top: var(--academic-pad);
+  right: var(--academic-pad);
+  width: var(--academic-portrait-width);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 25%;
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 253, 248, 0.45);
+  border-radius: 0.45rem;
+  background: #76817b;
+}
+
+.academic-name-native {
+  padding-right: calc(var(--academic-portrait-width) + 0.8rem);
+  color: #e3cc9e;
+  font: 400 clamp(1.05rem, 3.8vw, 1.5rem)/1.35 "Noto Serif CJK SC", "Songti SC", SimSun, serif;
+  letter-spacing: 0.08em;
+}
+
+.academic-name-native::after {
+  content: "";
+  display: block;
+  width: 2rem;
+  margin: 0.8rem 0 1rem;
+  border-top: 2px solid #d5ba81;
+}
+
+@media (min-width: 68em) {
+  .page__inner-wrap:has(.academic-portrait) {
+    --academic-portrait-width: clamp(8rem, 15vw, 11rem);
+  }
+
+  #main .page:has(.academic-portrait) .page__title {
+    font-size: clamp(3.4rem, 7vw, 5.15rem);
+  }
+
+  .academic-intro:has(.academic-portrait) {
+    padding-right: calc(var(--academic-pad) + var(--academic-portrait-width) + 1.3rem);
+  }
+
+  .academic-portrait {
+    aspect-ratio: 4 / 5;
+  }
+
+  .academic-name-native {
+    padding-right: 0;
+  }
+}
