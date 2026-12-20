@@ -349,7 +349,7 @@ body {
   position: relative;
 }
 
-.page__inner-wrap:has(.academic-portrait) > header {
+.page .page__inner-wrap:has(.academic-portrait) > header {
   padding-right: calc(var(--academic-pad) + var(--academic-portrait-width) + 0.8rem);
 }
 
